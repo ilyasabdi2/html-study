@@ -1,0 +1,22 @@
+1 OPEN A TERMINE and type git. Its good if you get "git help -a"
+
+git init = Make the folder to start working with git.
+
+git add . = Tells git to track all filles.
+
+git commit -m "a message" - Attach a messege to the changes done.
+
+git confit --global user.email "emailusedingithub"
+
+git config --global user.name "githubusername"
+
+Reapt -git commit -m "a message" 
+
+git remote add origin https://github.com/ilyasabdi2/html-study.git -connect folder in your comp to a git repository
+
+git push origin master = this push code from your computer to github repository
+
+- A pop up appears 
+- sing In In Browser (take you to Browser)
+- Authorize (Green Button) or sing In or Validate Account or All of them
+- Check if the 
